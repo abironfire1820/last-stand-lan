@@ -1,0 +1,15 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+
+# Build output
+build/
+*.apk
+*.aab
+*.pck
+*.zip
+
+# Local editor / OS noise
+.DS_Store
+Thumbs.db

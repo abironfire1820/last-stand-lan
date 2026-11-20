@@ -1,0 +1,66 @@
+; Engine configuration file.
+; Low-end Android LAN TDM shooter - see PLAN.md / DECISIONS.md.
+; Godot 4.3, Compatibility (OpenGL ES 3) renderer.
+
+config_version=5
+
+[application]
+
+config/name="Last Stand LAN"
+config/description="Original low-end Android LAN TDM shooter. Host-authoritative, no internet, no accounts."
+config/version="0.3.0-m10"
+run/main_scene="res://App/splash.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.06, 0.07, 0.09, 1)
+
+[autoload]
+
+Game="*res://App/game.gd"
+SaveSystem="*res://App/save_system.gd"
+SettingsStore="*res://Settings/settings_store.gd"
+ProfileStore="*res://Profile/profile_store.gd"
+DataStore="*res://Data/data_store.gd"
+Party="*res://Net/party_state.gd"
+SceneFlow="*res://App/scene_flow.gd"
+HudLayouts="*res://HUD/hud_layouts.gd"
+Sfx="*res://Audio/sfx.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+window/vsync/vsync_mode=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[layer_names]
+
+3d_physics/layer_1="world"
+3d_physics/layer_2="players"
+3d_physics/layer_3="hitboxes"
+
+[physics]
+
+common/physics_ticks_per_second=30
+common/max_physics_steps_per_frame=4
+3d/default_gravity=14.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/screen_space_aa=0
+lights_and_shadows/directional_shadow/size=1024
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=0
+environment/defaults/default_clear_color=Color(0.09, 0.11, 0.14, 1)
