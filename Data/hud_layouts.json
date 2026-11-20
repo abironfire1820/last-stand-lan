@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "comment": "Normalized rects (x, y, w, h as 0-1 fractions of the screen). Defaults target a 1280x720 landscape layout; the editor saves user copies to user://hud_layouts.json. Presets only list overrides plus hidden elements.",
+  "elements": {
+    "look_area":      {"x": 0.00, "y": 0.00, "w": 1.00, "h": 1.00, "opacity": 1.0, "visible": true},
+    "move_stick":     {"x": 0.022, "y": 0.544, "w": 0.234, "h": 0.417, "opacity": 0.9, "visible": true},
+    "fire":           {"x": 0.847, "y": 0.728, "w": 0.117, "h": 0.208, "opacity": 0.9, "visible": true},
+    "fire_left":      {"x": 0.031, "y": 0.347, "w": 0.075, "h": 0.133, "opacity": 0.9, "visible": false},
+    "ads":            {"x": 0.766, "y": 0.817, "w": 0.066, "h": 0.117, "opacity": 0.85, "visible": true},
+    "jump":           {"x": 0.912, "y": 0.558, "w": 0.066, "h": 0.117, "opacity": 0.85, "visible": true},
+    "crouch":         {"x": 0.766, "y": 0.678, "w": 0.066, "h": 0.117, "opacity": 0.85, "visible": true},
+    "reload":         {"x": 0.839, "y": 0.558, "w": 0.066, "h": 0.117, "opacity": 0.85, "visible": true},
+    "weapon_swap":    {"x": 0.691, "y": 0.850, "w": 0.059, "h": 0.106, "opacity": 0.85, "visible": true},
+    "grenade":        {"x": 0.691, "y": 0.728, "w": 0.059, "h": 0.106, "opacity": 0.85, "visible": true},
+    "sprint":         {"x": 0.031, "y": 0.511, "w": 0.072, "h": 0.094, "opacity": 0.85, "visible": true},
+    "perspective":    {"x": 0.022, "y": 0.125, "w": 0.059, "h": 0.078, "opacity": 0.85, "visible": true},
+    "pause":          {"x": 0.022, "y": 0.039, "w": 0.050, "h": 0.067, "opacity": 0.85, "visible": true},
+    "health":         {"x": 0.020, "y": 0.892, "w": 0.180, "h": 0.025, "opacity": 1.0, "visible": true},
+    "ammo":           {"x": 0.797, "y": 0.872, "w": 0.180, "h": 0.050, "opacity": 1.0, "visible": true},
+    "weapon_name":    {"x": 0.797, "y": 0.839, "w": 0.180, "h": 0.033, "opacity": 1.0, "visible": true},
+    "grenade_label":  {"x": 0.797, "y": 0.797, "w": 0.180, "h": 0.033, "opacity": 1.0, "visible": true},
+    "score":          {"x": 0.297, "y": 0.017, "w": 0.406, "h": 0.044, "opacity": 1.0, "visible": true},
+    "kill_feed":      {"x": 0.719, "y": 0.078, "w": 0.266, "h": 0.222, "opacity": 1.0, "visible": true},
+    "minimap":        {"x": 0.300, "y": 0.740, "w": 0.130, "h": 0.230, "opacity": 0.9, "visible": true}
+  },
+  "presets": {
+    "two_finger": {},
+    "three_finger": {
+      "hidden": ["sprint"],
+      "elements": {
+        "jump":  {"x": 0.880, "y": 0.430, "w": 0.090, "h": 0.155},
+        "crouch":{"x": 0.770, "y": 0.610, "w": 0.080, "h": 0.135},
+        "reload":{"x": 0.690, "y": 0.560, "w": 0.075, "h": 0.130},
+        "ads":   {"x": 0.770, "y": 0.820, "w": 0.080, "h": 0.135},
+        "fire":  {"x": 0.860, "y": 0.700, "w": 0.130, "h": 0.240}
+      }
+    },
+    "four_finger": {
+      "elements": {
+        "fire_left": {"x": 0.030, "y": 0.330, "w": 0.100, "h": 0.180, "visible": true},
+        "jump":      {"x": 0.880, "y": 0.430, "w": 0.085, "h": 0.150},
+        "crouch":    {"x": 0.030, "y": 0.720, "w": 0.075, "h": 0.130},
+        "reload":    {"x": 0.780, "y": 0.560, "w": 0.075, "h": 0.130},
+        "ads":       {"x": 0.780, "y": 0.800, "w": 0.070, "h": 0.120},
+        "fire":      {"x": 0.865, "y": 0.690, "w": 0.125, "h": 0.230}
+      }
+    }
+  }
+}

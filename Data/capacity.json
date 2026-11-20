@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "comment": "Tunable cost model for the host-phone capacity probe. Numbers are starting estimates and must be re-tuned from real-device probes.",
+  "target_fps": 30,
+  "frame_budget_ms": 33.0,
+  "host_sim_budget_ms": 20.0,
+  "safety_margin": 0.8,
+  "base_reserve_ms": 4.0,
+  "default_cost_per_human_ms": 1.8,
+  "default_cost_per_bot_ms": 1.2,
+  "ram_reserve_mb": 320,
+  "ram_per_entity_mb": 55,
+  "bytes_per_client_per_sec": 15000,
+  "min_capacity": 2,
+  "protocol_peer_ceiling": 32,
+  "probe_duration_s": 2.5,
+  "probe_cache_hours": 24,
+  "warning_frame_p95_ms": 28.0,
+  "critical_frame_p95_ms": 32.0
+}

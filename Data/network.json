@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "discovery_port": 45871,
+  "broadcast_interval_s": 1.0,
+  "presence_timeout_s": 4.0,
+  "invite_timeout_s": 15.0,
+  "invite_retries": 3,
+  "retry_interval_s": 0.3,
+  "party_max": 8,
+  "snapshot_hz": 18,
+  "input_hz": 30,
+  "interpolation_ms": 100,
+  "lag_compensation_ms": 200,
+  "slot_hold_s": 30,
+  "capacity_probe_s": 2.5,
+  "link_latency_ms": 0,
+  "link_loss_pct": 0.0
+}

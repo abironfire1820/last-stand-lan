@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "skin_colors": ["#f1c9a5", "#d9a273", "#a9734a", "#7a4b2a", "#4f2f1c", "#c9d6b0"],
+  "outfits": [
+    { "id": "of_01", "name": "Field Gray", "primary": "#5b6472", "secondary": "#3b434f", "hat": "#2b3139" },
+    { "id": "of_02", "name": "Desert Tan", "primary": "#c2a878", "secondary": "#8f7a52", "hat": "#6d5c3c" },
+    { "id": "of_03", "name": "Urban Blue", "primary": "#3f5f8a", "secondary": "#2b4260", "hat": "#1e2f44" },
+    { "id": "of_04", "name": "Jungle", "primary": "#4e6b45", "secondary": "#33482e", "hat": "#24331f" },
+    { "id": "of_05", "name": "Night Ops", "primary": "#2a2f3a", "secondary": "#1a1e26", "hat": "#10131a" },
+    { "id": "of_06", "name": "Rust", "primary": "#9c5236", "secondary": "#6d3722", "hat": "#4d2717" },
+    { "id": "of_07", "name": "Arctic", "primary": "#d7dee6", "secondary": "#a9b4c0", "hat": "#8b96a3" },
+    { "id": "of_08", "name": "Crimson", "primary": "#a43a44", "secondary": "#75262e", "hat": "#521a20" },
+    { "id": "of_09", "name": "Olive", "primary": "#7d7f45", "secondary": "#5a5c30", "hat": "#41431f" },
+    { "id": "of_10", "name": "Copper", "primary": "#b07a4a", "secondary": "#7f5734", "hat": "#5c3d24" }
+  ]
+}

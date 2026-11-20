@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "grenades": [
+    {
+      "id": "frag",
+      "display_name": "Frag",
+      "damage": 105,
+      "radius_m": 6.0,
+      "inner_radius_m": 1.5,
+      "fuse_s": 3.5,
+      "throw_speed": 13.0,
+      "throw_lift": 0.18,
+      "max_carry": 2,
+      "self_damage_mult": 0.5,
+      "knockback_impulse": 3.5,
+      "trajectory_step_s": 0.05,
+      "trajectory_points": 36
+    }
+  ]
+}

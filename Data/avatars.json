@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "avatars": [
+    { "id": "av_01", "name": "Comet", "color": "#3fa9f5" },
+    { "id": "av_02", "name": "Ember", "color": "#f5533f" },
+    { "id": "av_03", "name": "Moss", "color": "#5fbf6a" },
+    { "id": "av_04", "name": "Amber", "color": "#f0b429" },
+    { "id": "av_05", "name": "Violet", "color": "#a86ff0" },
+    { "id": "av_06", "name": "Steel", "color": "#94a3b8" },
+    { "id": "av_07", "name": "Coral", "color": "#ff7f8a" },
+    { "id": "av_08", "name": "Teal", "color": "#2dd4bf" },
+    { "id": "av_09", "name": "Sand", "color": "#d9c08a" },
+    { "id": "av_10", "name": "Slate", "color": "#4a5a70" },
+    { "id": "av_11", "name": "Lime", "color": "#a3e635" },
+    { "id": "av_12", "name": "Rose", "color": "#f472b6" }
+  ]
+}

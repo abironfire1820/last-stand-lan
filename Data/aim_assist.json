@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "comment": "Touch aim assist. Strength (0..1) comes from settings; these are the shape/limits.",
+  "radius_m": 22.0,
+  "min_distance_m": 1.5,
+  "max_angle_deg": 6.0,
+  "slowdown": 0.7,
+  "ads_slowdown": 0.55,
+  "snap_deg_per_shot": 1.2,
+  "ads_auto_on_fire": false,
+  "default_strength": 0.35
+}
